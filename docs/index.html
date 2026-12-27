@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jilted</title>
+<meta name="description" content="They dumped you. You keep their stuff. Every big sell leaves a box on the porch."><meta property="og:title" content="Jilted"><meta property="og:description" content="They dumped you. You keep their stuff. Every big sell leaves a box on the porch.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://jilted.demonfuel14.workers.dev/"><meta property="og:image" content="https://jilted.demonfuel14.workers.dev/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="apple-touch-icon" href="touch.png">
+<meta name="theme-color" content="#b8574b">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="preload" as="font" type="font/woff" href="fonts/shrikhand.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff" href="fonts/onest.woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<div id="stage"><canvas id="gl" aria-label="A pink house’s front porch, with boxes of stuff left by people who sold"></canvas><div id="tags" aria-hidden="true"></div></div>
+<header><a class="logo" href="#" aria-label="Jilted"><svg viewBox="0 0 32 31" width="38" height="37" aria-hidden="true"><path fill="#fbf4e9" d="M16 30C6 22 1.500 16.500 1.500 10A7.500 7.500 0 0116 6a7.500 7.500 0 0114.500 4C30.500 16.500 26 22 16 30z"/><path fill="#8a5a2e" d="M12.300 6.800L16 6l3.700.800V21l-1.800-1.700L16 21l-1.900-1.700L12.300 21z"/></svg><span>Jilted</span></a><span class="grow"></span><button id="ca" hidden></button><a id="xl" hidden target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.700 3h3.300l-7.200 8.200L22.300 21h-6.600l-5.200-6.300L4.600 21H1.300l7.700-8.800L.900 3h6.800l4.700 5.800zm-1.200 16.100h1.800L6.900 4.800H5z"/></svg></a><button id="sound" aria-pressed="false" aria-label="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z"/><path class="on" d="M15.500 9a4 4 0 010 6M18 6.500a8 8 0 010 11"/><path class="off" d="M16 9.500l5 5m0-5l-5 5"/></svg></button></header>
+<main>
+<div id="hero">
+<section id="a"><h1>They dumped you. You keep their stuff.</h1><p id="sub"></p>
+ <div id="mine"><dl id="nums"></dl><div class="row"><a class="btn main" id="buy" target="_blank" rel="noopener">Buy</a><button class="btn" id="write">Write your own</button></div></div></section>
+<section id="chat" aria-label="Breakup texts"><h2 class="vh">Breakup texts</h2><ol id="msgs" class="scroll"></ol><p id="mode" role="status"></p>
+ <form id="say"><label for="words">Your breakup text</label><input id="words" maxlength="90" autocomplete="off"><button class="btn main" id="mk">Save as a picture</button><button type="button" class="btn" id="post">Post on X</button><button type="button" class="btn" id="nah">Never mind</button></form>
+ <button class="btn" id="save">Save the last breakup as a picture</button></section>
+</div>
+<div id="more">
+<section id="stayed" hidden><h2>How long have you stayed?</h2><p>Paste your wallet’s address or connect it. Looking is free, and this can’t move anything.</p><form id="ask"><label class="vh" for="addr">Wallet address</label><input id="addr" autocomplete="off" spellcheck="false" placeholder="Wallet address"><button class="btn main" id="look">Look</button><button type="button" class="btn" id="conn">Connect</button></form><div id="card" hidden><p id="rank"></p><p id="long"></p><p id="have"></p><button class="btn" id="saveCard">Save my card</button></div></section>
+<section id="who"><h2>Biggest breakups</h2><p id="whoNote"></p><table><thead><tr><th>Who</th><th>Sold</th><th>What they said</th><th>When</th></tr></thead><tbody id="line"></tbody></table></section>
+<section id="fair"><h2 id="fairH"></h2><div id="fairP"></div></section>
+<section id="small"></section>
+</div>
+</main>
+<div id="toast" role="status" hidden></div><div id="fail" hidden><div><h2>This browser can’t show the porch</h2><p>Turn on hardware acceleration, or try another browser.</p></div></div>
+<script type="module" src="app.js"></script>
+</body></html>
